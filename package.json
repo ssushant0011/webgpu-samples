@@ -48,7 +48,7 @@
     "eslint-config-prettier": "^8.10.0",
     "eslint-plugin-html": "^8.1.2",
     "eslint-plugin-prettier": "^4.2.1",
-    "glob": "^11.0.1",
+    "glob": "^12.0.0",
     "prettier": "^2.8.8",
     "rollup": "^4.30.1",
     "rollup-plugin-copy": "^3.5.0",
